@@ -15,6 +15,7 @@ Visual Studio 2013
 MSYS2
 YASM
 gas-preprocessor.pl(可选)
+
 **准备工作**
 
     进入MSYS2目录，将/usr/bin/link.exe重命名为link_bak.exe，避免与VS自带的link.exe冲突。
