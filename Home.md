@@ -21,6 +21,7 @@ gas-preprocessor.pl(可选)
     从http://yasm.tortall.net/Download.html下载yasm。注意，下载general use版本，不要VC++版。将新下载的（例如yasm-1.3.0-win64.exe）改为名yasm.exe替换到/usr/bin/yasm.exe，如果已存在yasm.exe，将其重命名为yasm_bak.exe备份。
     从https://github.com/FFmpeg/gas-preprocessor下载gas-preprocessor.pl，并放入/usr/bin目录
 
+
 **检查配置**
 
 从开始菜单打开Microsoft Visual Studio 2013 -> VS2013 x86 本机工具命令提示，用cd命令进入到msys2目录，执行
@@ -43,6 +44,7 @@ $ which gas-preprocessor.pl
 /usr/bin/gas-preprocessor.pl
 
 确认无误后，可以开始编译
+
 **编译FFmpeg**
 
 克隆FFmpeg源码
@@ -72,6 +74,7 @@ make install
 
 上述参数仅为示例，可根据自己的需求修改。其中<include_path>，<lib_path>，<install_path>在编译其它库时可以根据需要添加，比如libx264。其中--extra-ldflags不能像linux平台一下指定-L<lib_path>，因为msvc中的库目录指定方式为/LIBPATH:<lib_path>，所以此处需要按msvc的写法修改一下。
 至此，FFmpeg编译完成。
+
 
 **二、在Visual Studio 2013中编译FFmpeg**
 
@@ -139,6 +142,7 @@ make install
                                      ost->st->codec->pix_fmt, ost->st->codec->width, ost->st->codec->height, 1);
 
 至此，执行“生成（F7）”即可编译成功。
+
 
 **参考**
 
